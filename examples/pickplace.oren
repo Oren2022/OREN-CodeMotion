@@ -1,0 +1,8 @@
+# 抓取节拍示例
+# 两段关节动作 + 等待，模拟取放的节拍
+robot.joint(1).move_to(50)
+robot.joint(2).move_to(30)
+wait(1)
+robot.joint(2).move_to(-20)
+robot.joint(1).move_to(0)
+robot.joint(2).move_to(0)

@@ -1,0 +1,7 @@
+# 归零 / 关节绑定测试
+# 把前两个关节动一下再回零，用于验证关节绑定
+robot.joint(1).move_to(20)
+robot.joint(2).move_to(-20)
+wait(0.5)
+robot.joint(1).move_to(0)
+robot.joint(2).move_to(0)
