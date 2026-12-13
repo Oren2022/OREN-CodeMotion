@@ -76,9 +76,11 @@ See [CHANGELOG](CHANGELOG.md) for release notes.
 
 A live interactive demo is available — no sign-in required. Open it in any browser:
 
-**[Launch the live demo](https://af0665cfd2994ca09.app.workbuddy.host/?sharecode=ZT22CMGIRA)**
+**[Launch the live demo (GitHub Pages)](https://oren2022.github.io/OREN-CodeMotion/)**
 
-The demo loads the example "OREN Industrial Arm" for you to inspect joints and drive motion in 3D. Keep the full URL including the `?sharecode=...` parameter — removing it will show an "incomplete link" page.
+This is the stable, long-term link hosted on GitHub Pages. An alternative mirror is also available: [WorkBuddy demo](https://af0665cfd2994ca09.app.workbuddy.host/?sharecode=ZT22CMGIRA) (keep the full URL including `?sharecode=...`, or it shows an "incomplete link" page).
+
+The demo loads the example "OREN Industrial Arm" for you to inspect joints and drive motion in 3D.
 
 ---
 
@@ -204,9 +206,11 @@ URDF 解析、运动学 + 动力学、OREN Script、Python 隔离运行时、项
 
 已提供**无需登录的在线交互演示**，用任意浏览器打开即可：
 
-**[打开在线演示](https://af0665cfd2994ca09.app.workbuddy.host/?sharecode=ZT22CMGIRA)**
+**[打开在线演示（GitHub Pages，长期稳定）](https://oren2022.github.io/OREN-CodeMotion/)**
 
-演示默认载入示例机器人「OREN Industrial Arm」，可查看关节并在三维场景中驱动运动。请保留完整网址中的 `?sharecode=...` 参数，缺失会显示「链接不完整」提示页。
+这是托管在 GitHub Pages 上的长期稳定地址。另有备用镜像：[WorkBuddy 演示](https://af0665cfd2994ca09.app.workbuddy.host/?sharecode=ZT22CMGIRA)（请保留完整网址中的 `?sharecode=...` 参数，缺失会显示「链接不完整」提示页）。
+
+演示默认载入示例机器人「OREN Industrial Arm」，可查看关节并在三维场景中驱动运动。
 
 ### 联系方式
 
