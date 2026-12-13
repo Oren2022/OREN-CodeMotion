@@ -74,7 +74,11 @@ See [CHANGELOG](CHANGELOG.md) for release notes.
 
 ## Demo
 
-A stable public demo URL is being prepared and will be published here when available. *(An earlier demo link has expired.)*
+A live interactive demo is available — no sign-in required. Open it in any browser:
+
+**[Launch the live demo](https://af0665cfd2994ca09.app.workbuddy.host/?sharecode=ZT22CMGIRA)**
+
+The demo loads the example "OREN Industrial Arm" for you to inspect joints and drive motion in 3D. Keep the full URL including the `?sharecode=...` parameter — removing it will show an "incomplete link" page.
 
 ---
 
@@ -195,6 +199,14 @@ This repository is provided for **informational and showcase purposes only**. No
 URDF 解析、运动学 + 动力学、OREN Script、Python 隔离运行时、项目保存/恢复、桌面与浏览器构建均已实现并测试。v1.0 已在 Linux 构建 deb 安装包；Windows / macOS 构建配置就绪，需在对应系统产出。
 
 已知限制：mesh 碰撞仅用几何代理、不支持三角网格；不支持 `floating` / `planar` 关节；Python 桥接仅开放 `move_to` / `wait` / `read`；不还原 mesh 贴图材质；界面一次只编辑一个程序。
+
+### 在线演示
+
+已提供**无需登录的在线交互演示**，用任意浏览器打开即可：
+
+**[打开在线演示](https://af0665cfd2994ca09.app.workbuddy.host/?sharecode=ZT22CMGIRA)**
+
+演示默认载入示例机器人「OREN Industrial Arm」，可查看关节并在三维场景中驱动运动。请保留完整网址中的 `?sharecode=...` 参数，缺失会显示「链接不完整」提示页。
 
 ### 联系方式
 
